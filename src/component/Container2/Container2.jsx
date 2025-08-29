@@ -13,7 +13,7 @@ function Container2() {
                  <Row>
                  <Col md={4} sm={12} className="mb-4">
           <Card>
-            <Card.Img variant="top" src="house1.jpg" />
+            <Card.Img variant="top" src="Images/img1.jpg" />
             <Card.Body>
               <Card.Title>Property 1</Card.Title>
               <Card.Text>$500,000 · New York</Card.Text>
@@ -22,7 +22,7 @@ function Container2() {
         </Col>
         <Col md={4} sm={12} className="mb-4">
           <Card>
-            <Card.Img variant="top" src="house2.jpg" />
+            <Card.Img variant="top" src="Images/img1.jpg" />
             <Card.Body>
               <Card.Title>Property 2</Card.Title>
               <Card.Text>$600,000 · Los Angeles</Card.Text>
@@ -31,7 +31,7 @@ function Container2() {
         </Col>
         <Col md={4} sm={12} className="mb-4">
           <Card>
-            <Card.Img variant="top" src="house3.jpg" />
+            <Card.Img variant="top" src="Images/img1.jpg" />
             <Card.Body>
               <Card.Title>Property 3</Card.Title>
               <Card.Text>$450,000 · Chicago</Card.Text>
