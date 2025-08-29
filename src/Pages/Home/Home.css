@@ -81,9 +81,15 @@
    .social-icons{
   font-size: 1em !important;
 }
+.social-buttons{
+  display: block !important;
+}
 }
 
 @media screen and (max-width: 768px) {
+  .social-buttons{
+  display: block !important;
+}
   .top-container-content h4 {
     font-size: 3em;
   }
